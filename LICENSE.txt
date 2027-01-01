@@ -1,0 +1,13 @@
+OhuKitchen
+Copyright (c) 2026 Antero Music Lab
+
+All rights reserved.
+
+This software is provided for personal use. You may download, install
+and use OhuKitchen on your own devices.
+
+You may not copy, modify, redistribute, sell or sublicense this
+software, in whole or in part, without prior written permission from
+Antero Music Lab.
+
+The software is provided "as is", without warranty of any kind.
